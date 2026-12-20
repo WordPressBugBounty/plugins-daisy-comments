@@ -1,9 +1,9 @@
 === Daisy Comments — Disable Comments & Stop Spam ===
-Contributors: daisyplugins
+Contributors: daisyplugins, daisyweb
 Tags: comments, disable comments, hide comments, remove comments, turn off comments
 Requires at least: 5.2
-Tested up to: 6.9
-Stable tag: 1.0.12
+Tested up to: 7.2
+Stable tag: 1.0.13
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -39,6 +39,9 @@ Currently, the plugin disables comments site-wide. Future versions may include p
 == Screenshots ==
 
 == Changelog ==
+
+= 1.0.13 - Dec 20, 2026 =
+* Tested: WordPress 7.2 compatibility
 
 = 1.0.12 - Jan 01, 2026 =
 * Tested: WordPress 6.9 compatibility

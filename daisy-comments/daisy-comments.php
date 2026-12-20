@@ -3,12 +3,12 @@
  * Plugin Name:			Daisy Comments
  * Plugin URI:			https://wordpress.org/plugins/daisy-comments/
  * Description:			Disables comment functionality and hides all existing comments from your website.
- * Version:				1.0.12
+ * Version:				1.0.13
  * Requires at least:	5.2
  * Requires PHP:		7.2
- * Tested up to:		6.9
- * Author:				DaisyPlugins
- * Author URI:          https://profiles.wordpress.org/daisyplugins/
+ * Tested up to:		7.2
+ * Author:				DaisyWeb
+ * Author URI:          https://daisyweb.net/
  * License:				GPL v2 or later
  * License URI:			https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:			daisy-comments
